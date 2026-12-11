@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects &amp; Contact — Dhanashree N</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Dhanashree<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#skills">Skills &amp; Charts</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="#" class="btn btn-sm btn-outline download-resume-trigger">⬇ Download Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Projects Section -->
+  <section class="section">
+    <div class="container">
+      <div class="page-header">
+        <span class="badge">Portfolio Showcase</span>
+        <h1 class="section-title">Featured Projects</h1>
+        <p class="section-desc">
+          Academic and practical project work completed during my computer applications studies.
+        </p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="web">HTML / CSS / JS</button>
+      </div>
+
+      <!-- Projects + Visualization Grid -->
+      <div class="projects-grid" id="projectsGrid">
+        <article class="card project-card" data-category="web">
+          <div class="project-thumb thumb-1">
+            <span>HTML • CSS • JavaScript</span>
+          </div>
+          <div class="project-body">
+            <h3>Sentiment Analysis</h3>
+            <p>
+              Built with HTML, CSS, and JavaScript to analyze sentiment from user-uploaded datasets, classifying text entries into sentiment categories to uncover patterns and insights.
+            </p>
+            <div class="tag-list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Dataset Upload</span>
+            </div>
+            <div class="project-links">
+              <a href="#contact" class="btn btn-sm btn-primary">Request Project Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project Output Chart Card -->
+        <div class="card chart-card" data-category="web">
+          <h3>Sample Sentiment Output</h3>
+          <p class="chart-sub">Example classification breakdown from an uploaded dataset</p>
+
+          <div class="bar-row">
+            <div class="bar-label">
+              <span>Positive Sentiment</span>
+              <strong>62%</strong>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill fill-emerald" style="width: 62%;"></div>
+            </div>
+          </div>
+
+          <div class="bar-row">
+            <div class="bar-label">
+              <span>Neutral Sentiment</span>
+              <strong>23%</strong>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill fill-cyan" style="width: 23%;"></div>
+            </div>
+          </div>
+
+          <div class="bar-row">
+            <div class="bar-label">
+              <span>Negative Sentiment</span>
+              <strong>15%</strong>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill fill-pink" style="width: 15%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="section-desc">
+        Open to internships and entry-level opportunities in Chennai or remote. Feel free to reach out!
+      </p>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="card">
+            <h3>Contact Details</h3>
+            <ul class="contact-list">
+              <li><strong>Name:</strong> <span>Dhanashree N</span></li>
+              <li><strong>Email:</strong> <a href="mailto:ds06022005@gmail.com">ds06022005@gmail.com</a></li>
+              <li><strong>Phone:</strong> <a href="tel:9043717732">+91 9043717732</a></li>
+              <li><strong>Location:</strong> <span>Chennai, Tamil Nadu</span></li>
+            </ul>
+            <div style="margin-top: 1.25rem;">
+              <a href="#" class="btn btn-resume btn-sm download-resume-trigger">⬇ Download Resume</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="card contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Recruiter / Visitor Name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" placeholder="name@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Hi Dhanashree, I'd like to discuss an opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Dhanashree N. Built for BCA / MCA Fresher Portfolio.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
